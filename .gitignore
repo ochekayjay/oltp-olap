@@ -1,0 +1,10 @@
+.dbt-venv
+dbt-venv
+/dbt-venv
+.env
+keys
+google
+dags/__pycache__
+logs/dag_id=local_oltp_to_olap_dag_call
+logs/dag_processor
+dbt/logs

@@ -1,0 +1,12 @@
+customer_insights:
+  outputs:
+    dev:
+      dbname: airflowDbtDb
+      host: postgresdb
+      pass: deebeetee
+      port: 5432
+      schema: airflowDbtSchema
+      threads: 1
+      type: postgres
+      user: dbt
+  target: dev
